@@ -25,7 +25,6 @@ import (
 	admissionregistrationv1 "k8s.io/api/admissionregistration/v1"
 	corev1 "k8s.io/api/core/v1"
 	"k8s.io/apimachinery/pkg/types"
-	"k8s.io/utils/ptr"
 	"sigs.k8s.io/controller-runtime/pkg/envtest/komega"
 
 	. "github.com/onsi/gomega"
@@ -70,7 +69,7 @@ func newValidatingWebhookForTest(name string) admissionregistrationv1.Validating
 	return admissionregistrationv1.ValidatingWebhook{
 		Name:                    name,
 		AdmissionReviewVersions: []string{"v1"},
-		SideEffects:             ptr.To(admissionregistrationv1.SideEffectClassNone),
+		SideEffects:             new(admissionregistrationv1.SideEffectClassNone),
 		ClientConfig: admissionregistrationv1.WebhookClientConfig{
 			URL: new("https://" + name),
 		},
