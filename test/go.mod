@@ -6,7 +6,7 @@ replace github.com/cert-manager/webhook-cert-lib => ../
 
 require (
 	github.com/cert-manager/webhook-cert-lib v0.0.0-00010101000000-000000000000
-	github.com/onsi/ginkgo/v2 v2.40.5
+	github.com/onsi/ginkgo/v2 v2.41.0
 	github.com/onsi/gomega v1.47.6
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4
